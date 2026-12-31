@@ -1,24 +1,11 @@
 # Abdul Malik
 
-B.Tech Artificial Intelligence '27 | AI/ML | Deep Learning | LLMs
+**Artificial Intelligence | Machine Learning | Deep Learning**
 
-I'm interested in building intelligent systems and understanding the fundamentals behind machine learning and modern AI.
+B.Tech Artificial Intelligence student focused on machine learning, deep learning, and building intelligent systems.
 
-## Interests
+**Interests:** PyTorch · Transformers · LLMs · AI Research
 
-- Machine Learning & Deep Learning
-- PyTorch & Transformers
-- Large Language Models
-- AI Research
+**Currently exploring:** LLM training and model development.
 
-## Technologies
-
-Python · PyTorch · Scikit-learn · NumPy · Pandas · FAISS · Ollama · FastAPI
-
-## Currently Exploring
-
-Building Transformers from scratch and understanding LLM training and fine-tuning.
-
-## Connect
-
-"LinkedIn" (https://linkedin.com/in/abdulmalik02) · "GitHub" (https://github.com/MangoCode0)
+[LinkedIn](https://linkedin.com/in/abdulmalik02) · [GitHub](https://github.com/MangoCode0)
